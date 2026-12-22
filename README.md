@@ -29,6 +29,7 @@ I am a Computer Science student at the University of the Western Cape with an in
 
 - [Student Performance Analysis System](https://github.com/Iyazi-m/Student-perfomance-analysis)
 - [Customer Churn Prediction](https://github.com/Iyazi-m/Customer_Churn_Prediction)
+- [Customer Segmentation Using Machine Learning] (https://github.com/Iyazi-m/Customer_Segment_ML/tree/main)
 
 ## Contact
 
